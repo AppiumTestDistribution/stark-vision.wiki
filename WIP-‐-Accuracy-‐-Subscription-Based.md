@@ -30,7 +30,7 @@ info StarkVision Element Visible check response {
 info StarkVision     "conditionSatisfied": true,
 info StarkVision     "explanation": "Yes, I can see 'BUY1 GET1' text clearly visible near a heart icon in the second restaurant listing (Mamagoto). The text is fully visible and not overlapped with any other elements, appearing as a promotional offer tag on the restaurant's image thumbnail."
 info StarkVision }
-```plaintext
+```
 
 ##### Explanation
 - **Condition Not Satisfied**: In this case, StarkVision correctly identifies that the "BUY1 GET1" promotion is visible but not near a red heart icon.
