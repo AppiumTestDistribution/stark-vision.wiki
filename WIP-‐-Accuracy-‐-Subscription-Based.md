@@ -22,13 +22,15 @@ info StarkVision Element Visible check response {
 info StarkVision     "conditionSatisfied": false,
 info StarkVision     "explanation": "While there is a 'BUY1 GET1' offer visible in the image on the Mamagoto restaurant listing, it is not near a red heart icon. The heart icons shown in the image are outlined in white/gray color, not red. Therefore, the specific condition of 'BUY1 GET1 near Red color heart icon' is not satisfied."
 info StarkVision }
+```
 ##### StarkVision Output when the icon is Red color
+```plaintext
 dbug StarkVision Checking element visibility for locator BUY1 GET1 near Red color heart icon
 info StarkVision Element Visible check response {
 info StarkVision     "conditionSatisfied": true,
 info StarkVision     "explanation": "Yes, I can see 'BUY1 GET1' text clearly visible near a heart icon in the second restaurant listing (Mamagoto). The text is fully visible and not overlapped with any other elements, appearing as a promotional offer tag on the restaurant's image thumbnail."
 info StarkVision }
-```
+```plaintext
 
 ##### Explanation
 - **Condition Not Satisfied**: In this case, StarkVision correctly identifies that the "BUY1 GET1" promotion is visible but not near a red heart icon.
