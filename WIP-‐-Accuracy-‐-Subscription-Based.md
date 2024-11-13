@@ -96,3 +96,22 @@ info StarkVision     "conditionSastified": true,
 info StarkVision     "explanation": "Yes, there is a restaurant 'Mainland China' shown at the bottom portion of the image that has a '50% OFF UPTO ₹100' offer tag clearly visible on its listing card. The offer is completely visible and not overlapped with any other elements."
 info StarkVision }
 ```
+
+## Example 5:
+- **Objective**: Select the Plus icon near Chilli Garlic
+Image Example: 
+![image6](https://github.com/user-attachments/assets/179c7a25-652e-4d06-ba2d-2cf8200e2ce0)
+
+  
+##### Input Command
+```javascript
+await ai('Click on Plus icon near Chilli Garlic'); // There are so many Plus icon in this screen and proximity works well.
+```
+
+##### StarkVision Output
+```plaintext
+info StarkVision Element Visible check response {
+info StarkVision     "conditionSastified": true,
+info StarkVision     "explanation": "Yes, there is a clearly visible plus (+) icon near the 'Chilli Garlic' item in the 'COMPLETE YOUR MEAL' section. The plus icon appears in the top right corner of the Chilli Garlic dish thumbnail and is fully visible, not overlapped by any other elements."
+info StarkVision }
+```
