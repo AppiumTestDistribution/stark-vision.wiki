@@ -99,7 +99,6 @@ info StarkVision }
 
 ## Example 5:
 - **Objective**: Select the Plus icon near Chilli Garlic
-Image Example: 
 ![image6](https://github.com/user-attachments/assets/179c7a25-652e-4d06-ba2d-2cf8200e2ce0)
 
   
