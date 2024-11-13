@@ -75,3 +75,24 @@ info StarkVision     "conditionSastified": true,
 info StarkVision     "explanation": "Yes, there is a restaurant 'Mainland China' showing '50% OFF UPTO ₹100' offer that appears below the restaurant 'Mamagoto' which has a 'BUY1 GET1' offer. The 50% OFF tag is completely visible in the image and not overlapped with any other element."
 info StarkVision }
 ```
+
+## Example 4:
+- **Objective**: select the restaurant having 50% OFF Upto ₹100 at the bottom
+- **Image Example**:
+![image4](https://github.com/user-attachments/assets/51a09690-dc64-4c31-a0a9-906341efeb1e)
+
+
+  
+##### Input Command
+```javascript
+await ai('select the restaurant having 50% OFF Upto ₹100 at the bottom');
+```
+
+##### StarkVision Output
+```plaintext
+dbug StarkVision Checking element visibility for locator restaurant having 50% OFF Upto ₹100 at the bottom
+info StarkVision Element Visible check response {
+info StarkVision     "conditionSastified": true,
+info StarkVision     "explanation": "Yes, there is a restaurant 'Mainland China' shown at the bottom portion of the image that has a '50% OFF UPTO ₹100' offer tag clearly visible on its listing card. The offer is completely visible and not overlapped with any other elements."
+info StarkVision }
+```
